@@ -9,7 +9,7 @@ CryptoVolError                  # base — catch this to handle anything
 ├── AuthenticationError         # 401, or 403 without "plan" in the body
 ├── PlanLimitError              # 403 — reserved; every plan currently has full
 │                                #   access (all assets/sessions/history/Greeks),
-│                                #   pay-as-you-go at $0.001/call, so this
+│                                #   pay-as-you-go at $0.01/call, so this
 │                                #   shouldn't fire in practice today
 ├── NotFoundError               # 404 — no data for that date/session
 ├── ValidationError             # 400 / 422 — malformed params

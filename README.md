@@ -26,7 +26,7 @@ pip install "cryptovol[pandas]"
 
 ## Get an API key
 
-Sign up at **[cryptovol.io/signup](https://www.cryptovol.io/signup)** — free, no card required. Your key (`cvk_live_...`) appears on [cryptovol.io/account](https://www.cryptovol.io/account). Every account gets full access from day one; every API call is billed pay-as-you-go at $0.001.
+Sign up at **[cryptovol.io/signup](https://www.cryptovol.io/signup)** — free, no card required. Your key (`cvk_live_...`) appears on [cryptovol.io/account](https://www.cryptovol.io/account). Every account gets full access; API calls are billed pay-as-you-go at $0.01 each, so buy a credit pack on the account page before your first call.
 
 ## Quick start
 
@@ -205,7 +205,7 @@ data = cv.vol_index(ccy="BTC", tenor="30D", raw=True)
 
 ## Pricing
 
-There are no feature tiers — every account gets full access: all six assets (BTC, ETH, SOL, XRP, AVAX, TRX), all three sessions (Asia, London, US), full history, Greeks/analytics, and raw quotes. Every API call is billed pay-as-you-go at a **flat $0.001 per request**, same rate for everyone. Sign up free at [cryptovol.io/signup](https://www.cryptovol.io/signup) — no card required — and start calling immediately.
+There are no feature tiers — every account gets full access: all six assets (BTC, ETH, SOL, XRP, AVAX, TRX), all three sessions (Asia, London, US), full history, Greeks/analytics, and raw quotes. Every API call is billed pay-as-you-go at a **flat $0.01 per request** ($10 per 1,000 calls), same rate for everyone. Sign up free at [cryptovol.io/signup](https://www.cryptovol.io/signup), then buy credits on [cryptovol.io/account](https://www.cryptovol.io/account) ($5 / $10 / $25 / $50 packs). The web dashboard is free with an account.
 
 Full details at **[cryptovol.io/api](https://www.cryptovol.io/api)**.
 
